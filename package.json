@@ -1,0 +1,23 @@
+{
+  "name": "medlab-academy",
+  "version": "1.1.0",
+  "private": true,
+  "description": "MedLab Academy offline-capable website and Android app",
+  "scripts": {
+    "prepare:offline": "node scripts/prepare-offline.mjs",
+    "android:sync": "cap sync android",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/core": "^6.2.1",
+    "htm": "3.1.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.160.0",
+    "three-legacy": "npm:three@0.128.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.1"
+  }
+}
